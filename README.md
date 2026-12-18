@@ -9,6 +9,8 @@
     * [A Navegação no Absurdo e a Implementação num Mundo Incerto: Idealismo ou Pragmatismo?](#a-navegação-no-absurdo-e-a-implementação-num-mundo-incerto-idealismo-ou-pragmatismo)
     * [Abraçar o Absurdo através da Ação: A busca por um Equilíbrio Impossível](#abraçar-o-absurdo-através-da-ação-a-busca-por-um-equilíbrio-impossível)
   * [Epílogo: Mais Perguntas que Respostas.](#epílogo-mais-perguntas-que-respostas)
+  * [Odes](#odes)
+    * [Ode à Mística](livro/odes/ode-a-mistica.md)
 <!-- TOC -->
 # O Livro do Desassossego
 Renasce aqui aquele que voltará a ser a representação de todo o desassossego numa sociedade em decadência.
@@ -41,3 +43,8 @@ Renasce aqui aquele que voltará a ser a representação de todo o desassossego 
 - A Biblioteca Mundial como um testemunho da capacidade humana de se revoltar contra o vazio através de escolhas conscientes e sustentáveis.
 ## [Epílogo](livro/epílogo/bibliografia.md): Mais Perguntas que Respostas.
 - Uma lista de obras, debates e dilemas para continuar a provocar, questionar e, quem sabe, encontrar alguma clareza no caos.
+## Odes
+- Série paralela aos capítulos heteronímicos: odes e dedicatórias na primeira pessoa do autor, fora das vozes de Campos e Soares. Índice em [livro/odes](livro/odes/README.md).
+### [Ode à Mística](livro/odes/ode-a-mistica.md)
+- Ode-dedicatória de Fábio Rafael Coutada, escrita para o aniversário de Letícia em 2026-12-01.
+- Natureza, seiva, fogo e água; a dúvida do autor sobre o próprio lugar no universo, entre a auto-irrisão e a ternura.
