@@ -1,6 +1,6 @@
-> **HARD RULE — DO NOT USE THE SAVEARTH GIGABYTE RIG**
+> **HARD RULE — USE PORTUGAL FUTURISTA SERVICES, NOT SAVEARTH'S**
 >
-> Never use, connect to, target, deploy to, schedule work on, or otherwise touch the Gigabyte rig that is used by Savearth — including its Proxmox host, VMs/CTs, storage, network, and attached hardware. Portugal Futurista and Aurelio work must use other approved resources.
+> Portugal Futurista owns and operates the Gigabyte Proxmox infrastructure (host, VMs/CTs, storage, network, and attached hardware) and may use it, including building Portugal Futurista-owned replicas of useful rigs/concepts. Never use, connect to, deploy to, or depend on tools, services, cloud accounts, certificates, namespaces, or deployed instances created for Savearth. Replicate the useful pieces under Portugal Futurista ownership instead.
 
 # Agent Notes — O Livro do Desassossego
 
