@@ -1,3 +1,7 @@
+> **HARD RULE — DO NOT USE THE SAVEARTH GIGABYTE RIG**
+>
+> Never use, connect to, target, deploy to, schedule work on, or otherwise touch the Gigabyte rig that is used by Savearth — including its Proxmox host, VMs/CTs, storage, network, and attached hardware. Portugal Futurista and Aurelio work must use other approved resources.
+
 # Agent Notes — O Livro do Desassossego
 
 ## What is this repo?
